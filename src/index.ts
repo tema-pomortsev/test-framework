@@ -30,5 +30,4 @@ class Counter {
         this.info = e.target.value;
     }
 }
-
 mountComponent(Counter, document.body);
